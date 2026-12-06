@@ -11,12 +11,13 @@
 ![TypeScript](https://img.shields.io/badge/TypeScript-5.9-3178c6?style=flat-square)
 ![Node.js 24](https://img.shields.io/badge/Node.js-24-5fa04e?style=flat-square)
 ![Prototype](https://img.shields.io/badge/試遊版-実写真1問-d5a451?style=flat-square)
+[![Checks and GitHub Pages](https://github.com/nightyknite/webgame2/actions/workflows/check.yml/badge.svg)](https://github.com/nightyknite/webgame2/actions/workflows/check.yml)
 
-[遊び方](#遊び方) · [Androidで遊ぶ](#android-chromeで試遊する) · [開発と検証](#検証) · [配信](#github-pagesで公開する)
+[**▶ ブラウザで遊ぶ**](https://nightyknite.github.io/webgame2/) · [遊び方](#遊び方) · [Androidで遊ぶ](#android-chromeで試遊する) · [開発と検証](#検証) · [配信](#github-pagesで公開する)
 
 </div>
 
-> **現在は1問・1,000点満点の試遊版です。** 5問版は今後の予定です。公開URLはGitHub Pagesへの配信確認後に掲載します。
+> **現在は1問・1,000点満点の試遊版です。** [GitHub Pagesで公開中](https://nightyknite.github.io/webgame2/)。5問版は今後の予定です。
 
 ## この景色、どこから？
 

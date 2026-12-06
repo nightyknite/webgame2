@@ -1,0 +1,26 @@
+{
+  "version": "prototype-1",
+  "questions": [
+    {
+      "id": "scene-01",
+      "image": "photos/scene-01.webp",
+      "imageAlt": "青空の下、手前の木々の奥に雪をかぶった大きな山が見える",
+      "location": { "lat": 35.549227, "lng": 138.809238 },
+      "place": "三ッ峠山・開運山の山頂付近",
+      "prefecture": "山梨県",
+      "mountains": ["富士山"],
+      "explanation": "雪をかぶった円すい形の山は富士山。手前の木々の奥に、富士山の長い裾野を見下ろせるのが手掛かりです。河口湖の北東にある三ッ峠山の開運山から、南南西に富士山を望んでいます。",
+      "coordinateEvidence": "Wikimedia Commons掲載の原画像にあるWGS 84のGPS座標を採用。山からの展望に掲載された開運山の山頂座標（35.54934, 138.80908）から約19 m。",
+      "evidenceUrl": "https://fujisan3776.jp/tenbo/310/t0048.html",
+      "view": { "direction": "南南西（撮影座標と富士山頂の位置から推定）", "focalLength35mm": 75 },
+      "credit": {
+        "title": "Snowy Mt. Fuji",
+        "author": "Raita Futo",
+        "originalUrl": "https://www.flickr.com/photos/raita/48412627661/",
+        "recordUrl": "https://commons.wikimedia.org/wiki/File:Mount_Fuji_from_Mitsutouge_(48412627661).jpg",
+        "license": { "name": "CC BY", "version": "2.0", "url": "https://creativecommons.org/licenses/by/2.0/" },
+        "changes": "長辺1,600pxに縮小、WebPに変換、メタデータを除去"
+      }
+    }
+  ]
+}
